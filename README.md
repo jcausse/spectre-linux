@@ -4,4 +4,4 @@ This is a set of fixes and customizations I applied to my Fedora installation on
 
 * [WiFi D3Cold disable](https://github.com/jcausse/spectre-linux/blob/main/guides/wifi-d3cold-disable.md)
 * [Touchpad Palm Rejection](https://github.com/jcausse/spectre-linux/blob/main/guides/touchpad-palm-rejection.md)
-* [Audio Mute LEDs **NO LONGER NEEDED IN FEDORA 45**](https://github.com/jcausse/spectre-linux/blob/main/guides/audio-mute-leds.md)
+* **LEGACY**: [Audio Mute LEDs](https://github.com/jcausse/spectre-linux/blob/main/guides/audio-mute-leds.md). This fix is no longer needed in Fedora 45 KDE Plasma. Not sure if the LEDs are working in other distros or in Fedora Workstation (GNOME).
